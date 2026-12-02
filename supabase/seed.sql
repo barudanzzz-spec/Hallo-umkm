@@ -1,0 +1,3 @@
+-- Optional local development seed.
+-- Create a user through Supabase Auth first, then insert a business using that user's UUID.
+-- Do not put real user credentials in this file.

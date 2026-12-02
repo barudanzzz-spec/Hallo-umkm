@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "HALLO UMKM",
+    "slug": "hallo-umkm",
+    "scheme": "halloumkm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite"
+    ],
+    "android": {
+      "package": "com.halloumkm.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#087F5B"
+      }
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
