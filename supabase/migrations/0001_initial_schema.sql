@@ -191,7 +191,7 @@ create or replace function public.is_business_member(target_business_id uuid)
 returns boolean
 language sql
 stable
-security invoker
+security definer
 set search_path = ''
 as $$
   select exists (
